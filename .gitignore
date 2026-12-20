@@ -1,0 +1,12 @@
+.env
+.venv/
+web/node_modules/
+web/.next/
+web/.env.local
+web/
+package-lock.json
+__pycache__/
+*.py[cod]
+db.sqlite3
+staticfiles/
+media/
