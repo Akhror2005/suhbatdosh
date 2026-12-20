@@ -61,7 +61,7 @@ Node.js talab qilinmaydi. `python manage.py runserver` buyrug‘ini loyiha ildiz
 4. HOKAS start command:
 
 ```sh
-python manage.py migrate && python manage.py collectstatic --noinput && gunicorn config.wsgi:application --bind 0.0.0.0:${PORT:-8000} --workers 2 --timeout 120
+python manage.py migrate && python manage.py collectstatic --noinput && gunicorn config.wsgi:application --bind 0.0.0.0:80 --workers 2 --timeout 120
 ```
 
 5. HOKAS bergan HTTPS URL’ni oching. `/api/health/` `status: ok` qaytarishi kerak. So‘ng shu URL’ni mavjud Telegram botdagi Web App tugmasiga ulang.
