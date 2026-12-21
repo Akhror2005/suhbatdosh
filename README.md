@@ -57,7 +57,7 @@ Node.js talab qilinmaydi. `python manage.py runserver` buyrug‘ini loyiha ildiz
 
 1. Loyihani GitHub’ga push qiling. `.env` va `db.sqlite3` repoga kirmasligi kerak.
 2. HOKAS’da **yangi Python web server** ochib GitHub repository’ni ulang. Ishlayotgan Telegram bot serveriga deploy qilmang; Python web app’ni alohida server/container sifatida yarating.
-3. HOKAS environment variables’da quyidagilarni belgilang: `DJANGO_SECRET_KEY` (uzun tasodifiy qiymat), `DJANGO_DEBUG=false`, `HOKAS_HOSTNAME` (HOKAS bergan host, protokolsiz), `TELEGRAM_BOT_TOKEN`, `OPENAI_API_KEY`, `OPENAI_MODEL=gpt-4o-mini`, `AI_ENERGY_COST=0`. Kalitlarni GitHub’ga yozmang.
+3. HOKAS environment variables’da quyidagilarni belgilang: `DJANGO_SECRET_KEY` (uzun tasodifiy qiymat), `DJANGO_DEBUG=false`, `HOKAS_HOSTNAME` (HOKAS bergan host, protokolsiz), `TELEGRAM_BOT_TOKEN`, `AI_PROVIDER=gemini`, `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-3.8-flash`, `AI_ENERGY_COST=0`. Kalitlarni GitHub’ga yozmang.
 4. HOKAS start command:
 
 ```sh
