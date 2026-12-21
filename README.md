@@ -51,7 +51,7 @@ Balans o‘zgarishlari `wallets.services.change_balance` orqali yoziladi. Ushbu 
 
 ## Frontendni ishga tushirish
 
-Node.js talab qilinmaydi. `python manage.py runserver` buyrug‘ini loyiha ildizida bajaring. Login yoki ro‘yxatdan o‘tish formasi yo‘q: foydalanuvchi Telegram Mini App `initData` orqali avtomatik aniqlanadi. Oddiy brauzerda faqat Telegram’dan ochish yo‘riqnomasi chiqadi. Mini App URL’ni HTTPS manzil orqali bot sozlamasiga joylashtiring. Eski `web/` papkasi endi ishga tushirish uchun kerak emas.
+Node.js talab qilinmaydi. `python manage.py runserver` buyrug‘ini loyiha ildizida bajaring. Web sahifada username/parol orqali ro‘yxatdan o‘tish va kirish mavjud. Telegram `initData` orqali kirish API’si saqlangan, lekin frontendga keyingi bosqichda ulanadi. Eski `web/` papkasi endi ishga tushirish uchun kerak emas.
 
 ## HOKAS + GitHub deploy
 
